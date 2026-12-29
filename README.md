@@ -1,36 +1,34 @@
 # Weekly Mileage Planner
 
-A lightweight, interactive web dashboard designed to help runners and athletes plan their weekly training volume effectively.
+Plan a week of running: set a goal, fill in the days you already know, and split the rest evenly across the open days.
 
-This tool allows users to set a weekly mileage goal, input specific run distances for known training days, and automatically calculate or distribute the remaining distance needed to hit their target.
+**[Open the planner](https://pierceseigne.com/running-utilities/#weekly-mileage)**
 
-## Features
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/planner-dark.png">
+  <img src=".github/images/planner-light.png" alt="A 50-mile week in the planner, with a bar chart of miles per day" width="700">
+</picture>
 
-* **Real-Time Visualization:** Interactive bar chart (powered by Chart.js) updates instantly as you type.
-* **Goal Tracking:** Automatically calculates remaining mileage based on your input and weekly goal.
-* **Smart Distribution:** The "Distribute Remaining" feature automatically splits your remaining mileage equally across days that currently have 0 miles (useful for planning easy runs or filling gaps).
-* **Responsive Design:** Clean, minimalist UI that works seamlessly on desktop and mobile devices.
+## How it works
 
-## Getting Started
+1. Enter your **goal mileage** for the week.
+2. Enter the runs you have planned, such as a 10-mile workout on Tuesday and a 14-mile long run on Saturday.
+3. Click **Distribute Remaining Mileage**. The miles left are divided equally among the days you left blank. A day set to `0` stays a rest day.
 
-Since this project uses vanilla HTML, CSS, and JavaScript, you don't need to install any complex dependencies or build tools.
+The bar chart updates as you type. The page follows your system's light or dark theme, and the button in the corner switches it.
 
-### Prerequisites
+## Run it locally
 
-* A modern web browser (Chrome, Safari, Firefox, Edge).
-* An internet connection (to load the Chart.js library via CDN).
+There is nothing to install or build. Clone the repository and open `index.html` in a browser. Chart.js loads from a CDN, so the chart needs an internet connection.
 
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page structure and theme toggle |
+| `engine.js` | Mileage calculations and chart |
+| `styles.css` | Layout and light and dark themes |
 
-## 💡 How to Use
+Built with HTML, CSS, JavaScript, and [Chart.js](https://www.chartjs.org/).
 
-1.  **Set Your Goal:** Enter your target mileage for the week in the "Goal mileage" box (e.g., 50 miles).
-2.  **Log Known Runs:** Enter the distance for days where you have a specific workout planned (e.g., 10 miles on Tuesday, 14 miles on Saturday).
-3.  **Check the Graph:** Watch the bar chart update to visualize your load distribution.
-4.  **Auto-Plan:** Click **"Distribute remaining mileage"** to have the app automatically divide the miles you have left among your empty days.
+## Related
 
-## 🛠️ Tech Stack
-
-* **HTML5** - Semantic structure.
-* **CSS3** - Custom responsive styling with Flexbox and modern variables.
-* **JavaScript (ES6+)** - Core logic for calculations and DOM manipulation.
-* **[Chart.js](https://www.chartjs.org/)** - For data visualization.
+[Running Utilities](https://github.com/pseigne/running-utilities) puts this planner and the [Track Split Calculator](https://github.com/pseigne/track-split-calculator) on one page.
